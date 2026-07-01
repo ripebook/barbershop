@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" class="w-12 h-12">
+  <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="2"/>
+  <circle cx="50" cy="50" r="41" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M 35 38 L 30 25 L 42 30 L 50 18 L 58 30 L 70 25 L 65 38 Z" fill="currentColor"/>
+  <circle cx="30" cy="25" r="1.5" fill="currentColor"/>
+  <circle cx="50" cy="18" r="2" fill="currentColor"/>
+  <circle cx="70" cy="25" r="1.5" fill="currentColor"/>
+  <circle cx="38" cy="70" r="6" stroke="currentColor" stroke-width="2"/>
+  <circle cx="62" cy="70" r="6" stroke="currentColor" stroke-width="2"/>
+  <path d="M 38 64 L 62 30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 62 64 L 38 30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="50" cy="47" r="1.5" fill="currentColor"/>
+</svg>

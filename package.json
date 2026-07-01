@@ -1,0 +1,19 @@
+{
+  "name": "barberking-pro",
+  "version": "1.0.0",
+  "description": "Premium landing page for BarberKing Pro",
+  "type": "module",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./public/dist/style.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./public/dist/style.css --minify",
+    "preview": "serve public"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.1",
+    "serve": "^14.2.6",
+    "tailwindcss": "^4.3.1"
+  }
+}
